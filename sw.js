@@ -3,7 +3,7 @@
  * Persistent Cache-First Strategy for 100% Offline Capability
  */
 
-const CACHE_NAME = "pdftoolkit-v2.0";
+const CACHE_NAME = "pdftoolkit-v2.1";
 
 // Local core assets to cache immediately upon install
 const STATIC_ASSETS = [
@@ -72,19 +72,44 @@ self.addEventListener("activate", event => {
   );
 });
 
-// Fetch Event: Cache-First with Dynamic Network Fallback
+// Fetch Event: Network-First for HTML, bypass ad networks, Cache-First for static assets
 self.addEventListener("fetch", event => {
-  // Only handle GET requests
   if (event.request.method !== "GET") return;
+
+  const url = event.request.url;
+  // Never intercept or cache third-party ad network requests
+  if (
+    url.includes("bauval.org") ||
+    url.includes("abscloud.org") ||
+    url.includes("araplhn.org") ||
+    url.includes("highperformanceformat.com") ||
+    url.includes("adsterratools.com")
+  ) {
+    return;
+  }
+
+  // Network-First for HTML pages so live deployments update immediately
+  if (event.request.mode === "navigate" || event.request.headers.get("accept")?.includes("text/html")) {
+    event.respondWith(
+      fetch(event.request)
+        .then(networkResponse => {
+          if (networkResponse && networkResponse.status === 200) {
+            const responseToCache = networkResponse.clone();
+            caches.open(CACHE_NAME).then(cache => cache.put(event.request, responseToCache));
+          }
+          return networkResponse;
+        })
+        .catch(() => caches.match(event.request).then(res => res || caches.match("./index.html")))
+    );
+    return;
+  }
 
   event.respondWith(
     caches.match(event.request).then(cachedResponse => {
       if (cachedResponse) {
-        // Return from persistent local cache immediately
         return cachedResponse;
       }
 
-      // Fetch from network and dynamically cache for next offline use
       return fetch(event.request).then(networkResponse => {
         if (!networkResponse || networkResponse.status !== 200) {
           return networkResponse;
@@ -96,11 +121,6 @@ self.addEventListener("fetch", event => {
         });
 
         return networkResponse;
-      }).catch(() => {
-        // If offline and request is for navigation/HTML, return root page
-        if (event.request.headers.get("accept")?.includes("text/html")) {
-          return caches.match("./index.html");
-        }
       });
     })
   );
