@@ -1,4 +1,143 @@
-/* Custom animations & Glassmorphism styles */
+/* PDFToolkit — Tactile Paper & Filing Studio Design System */
+
+:root {
+  --desk-bg: #f5f1e6;
+  --desk-dot: #d6cfc0;
+  --paper: #fffdf8;
+  --manila: #f3e5c2;
+  --manila-soft: #faf5e8;
+  --ink: #1c1917;
+  --ink-muted: #57534e;
+  --accent: #b93815;
+  --accent-hover: #9a2d10;
+  --shadow-ink: 3px 3px 0 #1c1917;
+  --shadow-ink-sm: 2px 2px 0 #1c1917;
+}
+
+html.dark {
+  --desk-bg: #161412;
+  --desk-dot: #2d2925;
+  --paper: #1f1c19;
+  --manila: #2b2419;
+  --manila-soft: #25201a;
+  --ink: #f5f1e6;
+  --ink-muted: #a8a29e;
+  --accent: #ea580c;
+  --accent-hover: #c2410c;
+  --shadow-ink: 3px 3px 0 #000000;
+  --shadow-ink-sm: 2px 2px 0 #000000;
+}
+
+body.paper-desk {
+  background-color: var(--desk-bg);
+  background-image: radial-gradient(var(--desk-dot) 1px, transparent 1px);
+  background-size: 16px 16px;
+  color: var(--ink);
+}
+
+.studio-card {
+  background-color: var(--paper);
+  border: 1.5px solid var(--ink);
+  box-shadow: var(--shadow-ink);
+}
+
+.studio-card-sm {
+  background-color: var(--paper);
+  border: 1.5px solid var(--ink);
+  box-shadow: var(--shadow-ink-sm);
+}
+
+.studio-manila {
+  background-color: var(--manila);
+  border: 1.5px solid var(--ink);
+  box-shadow: var(--shadow-ink);
+}
+
+.studio-manila-soft {
+  background-color: var(--manila-soft);
+  border: 1.5px solid var(--ink);
+}
+
+.studio-btn {
+  border: 1.5px solid var(--ink);
+  box-shadow: var(--shadow-ink-sm);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+}
+
+.studio-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.studio-btn:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.studio-btn-primary {
+  background-color: var(--accent);
+  color: #fffdf8;
+  border: 1.5px solid var(--ink);
+  box-shadow: var(--shadow-ink-sm);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+}
+
+.studio-btn-primary:hover {
+  background-color: var(--accent-hover);
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.studio-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* Override app.js filter-btn Tailwind classes so Filing Studio tabs stay crisp */
+.paper-desk .filter-btn {
+  background-color: var(--paper) !important;
+  color: var(--ink) !important;
+  border: 1.5px solid var(--ink) !important;
+  box-shadow: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+}
+
+.paper-desk .filter-btn:hover {
+  background-color: var(--manila-soft) !important;
+}
+
+.paper-desk .filter-btn.active {
+  background-color: var(--manila) !important;
+  color: var(--ink) !important;
+  box-shadow: var(--shadow-ink-sm) !important;
+  font-weight: 700 !important;
+}
+
+.paper-desk .filter-btn.active .cat-badge {
+  background-color: var(--accent) !important;
+  color: #fffdf8 !important;
+}
+
+/* Tool Card tactile hover */
+.tool-card {
+  background-color: var(--paper);
+  border: 1.5px solid var(--ink);
+  box-shadow: var(--shadow-ink-sm);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.15s ease;
+}
+
+.tool-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 var(--ink);
+  background-color: var(--manila-soft);
+}
+
+.studio-text-muted {
+  color: var(--ink-muted);
+}
+
+.studio-border {
+  border-color: var(--ink);
+}
 
 @keyframes pulse-subtle {
   0%, 100% { opacity: 1; }
@@ -27,36 +166,27 @@
 }
 
 .dropzone {
-  border: 2px dashed rgba(99, 102, 241, 0.4);
+  border: 2px dashed rgba(185, 56, 21, 0.45);
   transition: all 0.2s ease-in-out;
 }
 
 .dropzone:hover, .dropzone.dragover {
-  border-color: #6366f1;
-  background-color: rgba(99, 102, 241, 0.05);
+  border-color: #b93815;
+  background-color: rgba(185, 56, 21, 0.06);
 }
 
-.tool-card {
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.tool-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.1);
-}
-
-/* Custom Scrollbar for document previewer */
+/* Custom Scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #0f172a;
+  background: var(--desk-bg);
 }
 ::-webkit-scrollbar-thumb {
-  background: #334155;
-  border-radius: 4px;
+  background: var(--ink-muted);
+  border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #475569;
+  background: var(--ink);
 }

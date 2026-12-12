@@ -1,47 +1,47 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <!-- SEO Primary Meta Tags -->
-  <title>PDFToolkit — Free & Private PDF Tools. No Upload. No Limits.</title>
-  <meta name="title" content="PDFToolkit — Free & Private PDF Tools. No Upload. No Limits.">
-  <meta name="description" content="24+ professional document tools running 100% in your browser. Convert, merge, compress, scan, sign & digitize PDFs privately. Zero server uploads. Works offline.">
+  <title>PDFToolkit — Filing Studio | 24+ Free &amp; Private PDF Tools</title>
+  <meta name="title" content="PDFToolkit — Filing Studio | 24+ Free &amp; Private PDF Tools">
+  <meta name="description" content="24+ professional document tools running 100% in your browser. Convert, merge, compress, scan, sign &amp; digitize PDFs privately. Zero server uploads. Works offline.">
   <meta name="keywords" content="pdf tools, jpg to pdf, pdf merger, compress image, document scanner, pdf to text, certificate generator, ocr pdf, split pdf, sign pdf, watermark pdf, online pdf tools, private pdf converter, offline pdf tools">
   <meta name="author" content="Manmath Sangave">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://pdftoolkit.app/">
+  <link rel="canonical" href="https://pdftoolkit-nine.vercel.app/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://pdftoolkit.app/">
-  <meta property="og:title" content="PDFToolkit — 24+ Free PDF & Document Tools">
+  <meta property="og:url" content="https://pdftoolkit-nine.vercel.app/">
+  <meta property="og:title" content="PDFToolkit — 24+ Free PDF &amp; Document Tools">
   <meta property="og:description" content="Convert, compress, merge, scan and digitize documents entirely in your browser. Zero server uploads.">
-  <meta property="og:image" content="https://pdftoolkit.app/assets/og-preview.png">
+  <meta property="og:image" content="https://pdftoolkit-nine.vercel.app/assets/og-preview.png">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://pdftoolkit.app/">
+  <meta property="twitter:url" content="https://pdftoolkit-nine.vercel.app/">
   <meta property="twitter:title" content="PDFToolkit — Free Private PDF Tools">
   <meta property="twitter:description" content="24+ tools. Zero server uploads. Works offline. 100% free.">
-  <meta property="twitter:image" content="https://pdftoolkit.app/assets/og-preview.png">
+  <meta property="twitter:image" content="https://pdftoolkit-nine.vercel.app/assets/og-preview.png">
 
-  <!-- Favicon — stylized PDF spark logo -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%236366f1'/><stop offset='100%25' stop-color='%23a855f7'/></linearGradient></defs><rect width='32' height='32' rx='7' fill='url(%23g)'/><text x='3' y='21' font-family='Arial Black' font-size='12' font-weight='900' fill='white'>PDF</text><polyline points='23,5 28,10 23,10' fill='none' stroke='%23fbbf24' stroke-width='2' stroke-linejoin='round'/><line x1='25.5' y1='5' x2='25.5' y2='10' stroke='%23fbbf24' stroke-width='2'/></svg>">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='5' fill='%23b93815'/><text x='3' y='21' font-family='Arial Black' font-size='12' font-weight='900' fill='white'>PDF</text></svg>">
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#4f46e5">
+  <meta name="theme-color" content="#b93815">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="PDFToolkit">
 
-  <!-- Schema.org JSON-LD Structured Data for Google Rich Results -->
+  <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "PDFToolkit",
-    "url": "https://pdftoolkit.app/",
+    "url": "https://pdftoolkit-nine.vercel.app/",
     "description": "24+ client-side private PDF and document tools — 100% browser-based, zero server uploads.",
     "author": {"@type": "Person", "name": "Manmath Sangave"},
     "applicationCategory": "UtilitiesApplication",
@@ -60,11 +60,11 @@
         extend: {
           colors: {
             brand: {
-              50: '#eef2ff',
-              100: '#e0e7ff',
-              500: '#6366f1',
-              600: '#4f46e5',
-              700: '#4338ca',
+              50: '#fff7ed',
+              100: '#ffedd5',
+              500: '#b93815',
+              600: '#9a2d10',
+              700: '#7c2d12',
             }
           }
         }
@@ -73,119 +73,193 @@
   </script>
   <script src="https://unpkg.com/lucide@latest"></script>
 
-  <!-- High-Performance Client-Side Document & PDF Libraries -->
-  <!-- PDF-LIB (PDF creation, merge, split) -->
+  <!-- Client-Side Document & PDF Libraries -->
   <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
-  <!-- PDF.js (PDF reading and page rendering) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-  <!-- Mammoth.js (DOCX to HTML/Text conversion) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
-  <!-- JSZip (Batch Image/PDF Export) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-  <!-- DOMPurify (XSS Prevention & HTML Sanitization) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.0.9/purify.min.js"></script>
-  <!-- Tesseract.js (Client-Side OCR) -->
   <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
-  <!-- QRCode.js (QR Code Generator) -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-  <!-- jsQR (Client-Side QR Code & Barcode Scanner) -->
   <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
-  <!-- Canvas Confetti (UX feedback) -->
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
 
   <link rel="stylesheet" href="styles.css">
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col font-sans antialiased selection:bg-indigo-500 selection:text-white">
+<body class="paper-desk min-h-screen flex flex-col font-sans antialiased">
 
-  <!-- Security Banner (Zero-Upload Guarantee) -->
-  <div class="bg-emerald-950/80 border-b border-emerald-500/30 px-4 py-2 text-xs text-emerald-300 text-center flex items-center justify-center gap-2">
-    <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
-    <span><strong>100% Client-Side Privacy:</strong> Your files never leave your browser. Zero server uploads, zero data logs.</span>
-  </div>
-
-  <header class="border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-xl sticky top-0 z-40">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl flex items-center justify-center shadow-lg shadow-indigo-500/25 flex-shrink-0" style="background:linear-gradient(135deg,#4f46e5,#7c3aed)">
-          <svg viewBox="0 0 32 32" fill="none" class="w-7 h-7">
-            <text x="2" y="20" font-family="Arial Black,sans-serif" font-size="10" font-weight="900" fill="white">PDF</text>
-            <polyline points="23,5 28,10 23,10" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linejoin="round"/>
-            <line x1="25.5" y1="5" x2="25.5" y2="10" stroke="#fbbf24" stroke-width="2"/>
-          </svg>
+  <!-- Top Filing Studio Header -->
+  <header class="sticky top-0 z-40 border-b-2 studio-border" style="background-color: var(--paper);">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <a href="#" class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-md flex items-center justify-center flex-shrink-0 studio-border border-[1.5px]" style="background-color: var(--accent); box-shadow: var(--shadow-ink-sm);">
+          <span class="text-white font-black text-sm tracking-tight studio-mono">PDF</span>
         </div>
-        <div>
-          <span class="text-xl font-black tracking-tight" style="background:linear-gradient(135deg,#818cf8,#a855f7 50%,#ec4899);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">PDFToolkit</span>
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="text-lg sm:text-xl font-black tracking-tight">PDFToolkit</span>
+            <span class="hidden sm:inline-block px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest studio-mono border studio-border" style="background-color: var(--manila);">DOCUMENT STUDIO</span>
+          </div>
+          <p class="text-[11px] studio-text-muted truncate hidden sm:block">Your Documents, Your Privacy &mdash; 100% Client-Side, Zero Uploads</p>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
-        <a href="#tools"   class="hover:text-indigo-400 transition-colors">Tools</a>
-        <a href="#about"   class="hover:text-indigo-400 transition-colors">About</a>
-        <a href="#reviews" class="hover:text-indigo-400 transition-colors">Reviews</a>
-        <a href="#faq"     class="hover:text-indigo-400 transition-colors">FAQ</a>
-        <a href="#support" class="hover:text-amber-400 transition-colors font-semibold text-amber-500 flex items-center gap-1">&#9749; Support</a>
-      </nav>
-
-      <div class="flex items-center gap-2.5">
-        <!-- PWA Offline Ready Badge -->
-        <div id="offlineStatusBadge" class="hidden sm:flex items-center gap-1.5 px-2.5 py-1 bg-emerald-950/80 border border-emerald-500/30 text-emerald-300 text-[11px] font-semibold rounded-full">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-          <span>Offline Ready</span>
+      <!-- Right Utility Controls -->
+      <div class="flex items-center gap-2 sm:gap-2.5 flex-shrink-0">
+        <div id="offlineStatusBadge" class="hidden md:flex items-center gap-2 px-3 py-1.5 text-[11px] studio-mono font-semibold border studio-border" style="background-color: var(--paper);">
+          <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+          <span>VAULT: 100% Local (Offline Ready)</span>
         </div>
 
-        <!-- PWA Install App Button -->
-        <button id="installPwaBtn" class="hidden px-3 py-1.5 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white rounded-lg text-xs font-bold flex items-center gap-1.5 shadow-md transition active:scale-95">
+        <button id="themeToggle" class="studio-btn px-3 py-1.5 rounded-md text-xs font-bold flex items-center gap-1.5" style="background-color: var(--paper);" title="Toggle Paper / Night Desk">
+          <i data-lucide="moon" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline" id="themeToggleLabel">Night Desk</span>
+        </button>
+
+        <button id="installPwaBtn" class="hidden studio-btn-primary px-3 py-1.5 rounded-md text-xs font-bold flex items-center gap-1.5">
           <i data-lucide="download" class="w-3.5 h-3.5"></i>
           <span>Install App</span>
         </button>
 
-        <button id="themeToggle" class="p-2 rounded-lg bg-slate-800/80 border border-slate-700/60 text-slate-400 hover:text-white hover:bg-slate-700 transition" title="Toggle Theme">
-          <i data-lucide="moon" class="w-4 h-4"></i>
-        </button>
+        <a href="#support" class="studio-btn px-3 py-1.5 rounded-md text-xs font-bold flex items-center gap-1.5" style="background-color: var(--ink); color: var(--paper);">
+          <span>&#9749;</span>
+          <span class="hidden sm:inline">Support</span>
+        </a>
       </div>
     </div>
   </header>
 
-  <main class="flex-grow">
+  <!-- Two-Column Filing Studio Workbench -->
+  <div class="max-w-[1440px] w-full mx-auto flex-grow flex flex-col lg:flex-row">
 
-   <!-- Hero Section -->
-  <section class="relative overflow-hidden">
-    <div class="absolute -top-40 -left-40 w-96 h-96 bg-indigo-600/20 rounded-full blur-3xl pointer-events-none"></div>
-    <div class="absolute -top-20 right-0 w-80 h-80 bg-purple-600/15 rounded-full blur-3xl pointer-events-none"></div>
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-6 text-center">
-      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-300 text-xs font-semibold mb-4">
-        <span class="w-2 h-2 rounded-full bg-indigo-400 animate-pulse"></span>
-        24+ Tools &nbsp;&bull;&nbsp; 100% Free &nbsp;&bull;&nbsp; 100% Private &nbsp;&bull;&nbsp; Works Offline
+    <!-- Left Filing Sidebar -->
+    <aside class="lg:w-72 w-full flex-shrink-0 border-b-2 lg:border-b-0 lg:border-r-2 studio-border p-4 sm:p-5 space-y-6" style="background-color: var(--desk-bg);">
+      <!-- 00 / PRIVACY VAULT -->
+      <div>
+        <div class="text-[10px] font-bold uppercase tracking-widest studio-mono studio-text-muted mb-2.5">00 / PRIVACY VAULT</div>
+        <div class="grid grid-cols-2 gap-2">
+          <div class="p-2.5 rounded-md studio-manila">
+            <div class="text-xs font-bold">Browser RAM</div>
+            <div class="text-[10px] studio-text-muted">Zero Server Upload</div>
+          </div>
+          <div class="p-2.5 rounded-md studio-card-sm">
+            <div class="text-xs font-bold">Offline PWA</div>
+            <div class="text-[10px] studio-text-muted">Works Anywhere</div>
+          </div>
+        </div>
+        <div class="mt-2 px-3 py-2 text-[11px] studio-mono border studio-border flex items-center gap-2" style="background-color: var(--paper);">
+          <span class="w-2 h-2 rounded-full bg-emerald-600 flex-shrink-0"></span>
+          <span>24+ Tools Unlocked &bull; Free</span>
+        </div>
       </div>
-      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white max-w-5xl mx-auto leading-tight">
-        Your Documents,<br><span style="background:linear-gradient(135deg,#818cf8,#a855f7 50%,#ec4899);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Your Privacy.</span>
-      </h1>
-      <p class="mt-4 text-base sm:text-lg text-slate-400 max-w-3xl mx-auto leading-relaxed">
-        Convert, merge, compress, sign, scan &amp; digitize documents entirely inside your browser.<br>
-        <strong class="text-slate-200">Zero server uploads. Zero data leaks. Zero sign-up required.</strong>
-      </p>
-      <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
-        <a href="#tools" class="inline-flex items-center gap-2 px-7 py-3 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-bold rounded-xl shadow-xl shadow-indigo-600/30 transition active:scale-95 text-base">
-          <i data-lucide="sparkles" class="w-4 h-4"></i><span>Explore All 24+ Tools</span>
-        </a>
-        <a href="#about" class="inline-flex items-center gap-2 px-6 py-3 bg-slate-800/80 border border-slate-700 hover:border-indigo-500/50 text-slate-300 hover:text-white font-semibold rounded-xl transition text-base">
-          <i data-lucide="user-round" class="w-4 h-4"></i><span>Meet the Developer</span>
-        </a>
-      </div>
-      <div class="mt-7 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto">
-        <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-3"><div class="text-xl sm:text-2xl font-black" style="background:linear-gradient(135deg,#818cf8,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">24+</div><div class="text-xs text-slate-500 mt-0.5">Professional Tools</div></div>
-        <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-3"><div class="text-xl sm:text-2xl font-black text-emerald-400">0 MB</div><div class="text-xs text-slate-500 mt-0.5">Sent to Server</div></div>
-        <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-3"><div class="text-xl sm:text-2xl font-black text-purple-400">&#8734;</div><div class="text-xs text-slate-500 mt-0.5">File Size Limit</div></div>
-        <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-3"><div class="text-xl sm:text-2xl font-black text-amber-400">Free</div><div class="text-xs text-slate-500 mt-0.5">Always &bull; No Watermark</div></div>
-      </div>
-    </div>
-  </section>
 
-    <!-- Adsterra 468x60 Banner (Above-the-Fold Ad Slot) -->
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-center">
-      <div class="bg-slate-900/40 border border-slate-800/80 rounded-2xl px-4 py-2.5 flex flex-col items-center gap-1.5 max-w-full overflow-x-auto">
-        <span class="text-[10px] uppercase tracking-widest text-slate-500 font-semibold">Advertisement &bull; Keeps PDFToolkit Free</span>
-        <div class="min-h-[60px] flex items-center justify-center rounded-lg overflow-hidden">
+      <!-- 01 / TOOL CATEGORIES -->
+      <div>
+        <div class="text-[10px] font-bold uppercase tracking-widest studio-mono studio-text-muted mb-2.5">01 / TOOL CATEGORIES</div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-2">
+          <button class="filter-btn active w-full text-left p-2.5 rounded-md flex items-center gap-2.5" data-filter="all">
+            <span class="cat-badge w-6 h-6 rounded-sm flex items-center justify-center text-xs font-black studio-mono border studio-border flex-shrink-0" style="background-color: var(--accent); color: #fff;">A</span>
+            <span class="min-w-0">
+              <span class="block text-xs font-bold leading-tight">All 24+ Tools</span>
+              <span class="block text-[10px] studio-text-muted truncate">Full Utility Suite</span>
+            </span>
+          </button>
+
+          <button class="filter-btn w-full text-left p-2.5 rounded-md flex items-center gap-2.5" data-filter="pdf">
+            <span class="cat-badge w-6 h-6 rounded-sm flex items-center justify-center text-xs font-black studio-mono border studio-border flex-shrink-0" style="background-color: var(--manila);">B</span>
+            <span class="min-w-0">
+              <span class="block text-xs font-bold leading-tight">PDF Tools</span>
+              <span class="block text-[10px] studio-text-muted truncate">Merge, Split, Rotate, Pages</span>
+            </span>
+          </button>
+
+          <button class="filter-btn w-full text-left p-2.5 rounded-md flex items-center gap-2.5" data-filter="security">
+            <span class="cat-badge w-6 h-6 rounded-sm flex items-center justify-center text-xs font-black studio-mono border studio-border flex-shrink-0" style="background-color: var(--manila);">C</span>
+            <span class="min-w-0">
+              <span class="block text-xs font-bold leading-tight">Security &amp; Sign</span>
+              <span class="block text-[10px] studio-text-muted truncate">Sign, Watermark, Redact</span>
+            </span>
+          </button>
+
+          <button class="filter-btn w-full text-left p-2.5 rounded-md flex items-center gap-2.5" data-filter="image">
+            <span class="cat-badge w-6 h-6 rounded-sm flex items-center justify-center text-xs font-black studio-mono border studio-border flex-shrink-0" style="background-color: var(--manila);">D</span>
+            <span class="min-w-0">
+              <span class="block text-xs font-bold leading-tight">Image Tools</span>
+              <span class="block text-[10px] studio-text-muted truncate">Compress, Convert, Palette</span>
+            </span>
+          </button>
+
+          <button class="filter-btn w-full text-left p-2.5 rounded-md flex items-center gap-2.5" data-filter="ai">
+            <span class="cat-badge w-6 h-6 rounded-sm flex items-center justify-center text-xs font-black studio-mono border studio-border flex-shrink-0" style="background-color: var(--manila);">E</span>
+            <span class="min-w-0">
+              <span class="block text-xs font-bold leading-tight">Convert &amp; AI</span>
+              <span class="block text-[10px] studio-text-muted truncate">OCR, Scan, Certs, Invoice</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- 02 / QUICK DRAWERS -->
+      <div>
+        <div class="text-[10px] font-bold uppercase tracking-widest studio-mono studio-text-muted mb-2.5">02 / STUDIO DRAWERS</div>
+        <nav class="space-y-1.5 text-xs font-semibold">
+          <a href="#tools" class="flex items-center justify-between px-3 py-2 rounded-md studio-card-sm hover:opacity-90">
+            <span class="flex items-center gap-2"><span class="w-2 h-2 inline-block" style="background-color: var(--accent);"></span> All Utilities</span>
+            <span class="px-1.5 py-0.5 text-[10px] studio-mono border studio-border" style="background-color: var(--ink); color: var(--paper);">24</span>
+          </a>
+          <a href="#security" class="flex items-center justify-between px-3 py-2 rounded-md border studio-border hover:opacity-80" style="background-color: var(--paper);">
+            <span>Security Architecture</span>
+            <span class="studio-mono text-[10px] studio-text-muted">&rarr;</span>
+          </a>
+          <a href="#about" class="flex items-center justify-between px-3 py-2 rounded-md border studio-border hover:opacity-80" style="background-color: var(--paper);">
+            <span>About Developer</span>
+            <span class="studio-mono text-[10px] studio-text-muted">&rarr;</span>
+          </a>
+          <a href="#reviews" class="flex items-center justify-between px-3 py-2 rounded-md border studio-border hover:opacity-80" style="background-color: var(--paper);">
+            <span>Community Reviews</span>
+            <span class="studio-mono text-[10px] studio-text-muted">&rarr;</span>
+          </a>
+          <a href="#support" class="flex items-center justify-between px-3 py-2 rounded-md studio-manila-soft hover:opacity-90">
+            <span>&#9749; Buy Me a Chai</span>
+            <span class="studio-mono text-[10px] font-bold" style="color: var(--accent);">UPI</span>
+          </a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Main Right Workspace -->
+    <main class="flex-1 min-w-0 p-4 sm:p-6 lg:p-8 space-y-6">
+
+      <!-- Featured Studio Manila Banner -->
+      <section class="studio-manila rounded-md p-5 sm:p-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1.5 max-w-2xl">
+            <div class="text-[10px] font-bold uppercase tracking-widest studio-mono" style="color: var(--accent);">CLIENT-SIDE DOCUMENT STUDIO &bull; ZERO UPLOAD GUARANTEE</div>
+            <h1 class="text-2xl sm:text-3xl font-black tracking-tight leading-tight">
+              Your Documents, Your Privacy &mdash; Processed Locally, Delivered Instantly.
+            </h1>
+            <p class="text-xs sm:text-sm studio-text-muted leading-relaxed">
+              Convert, merge, compress, sign, scan &amp; digitize documents directly inside your browser. Zero server uploads, zero watermarks, works offline.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2.5 flex-shrink-0">
+            <a href="#tools" class="studio-btn-primary px-4 py-2.5 rounded-md text-xs sm:text-sm font-bold flex items-center gap-2">
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+              <span>Open Tools</span>
+            </a>
+            <a href="#about" class="studio-btn px-4 py-2.5 rounded-md text-xs sm:text-sm font-bold flex items-center gap-2" style="background-color: var(--paper);">
+              <i data-lucide="user-round" class="w-4 h-4"></i>
+              <span>Developer</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Adsterra 468x60 Banner (Above-the-Fold Ad Slot) -->
+      <div class="studio-card rounded-md p-3 flex flex-col items-center justify-center gap-1.5 overflow-x-auto">
+        <span class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted">00 / SPONSORED &bull; KEEPS PDFTOOLKIT 100% FREE</span>
+        <div class="min-h-[60px] flex items-center justify-center">
           <script>
             atOptions = {
               'key' : 'e1d33e757a1ea8d37fe6ceff67c46833',
@@ -198,345 +272,377 @@
           <script data-cfasync="false" src="https://bauval.org/22/e1d33e757a1ea8d37fe6ceff67c46833"></script>
         </div>
       </div>
-    </div>
 
-    <!-- Toolbox Grid Section -->
-    <section id="tools" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
-        <div>
-          <h2 class="text-2xl font-bold text-white">Full Utility Suite</h2>
-          <p class="text-sm text-slate-400">24+ professional private tools running 100% in your browser</p>
+      <!-- 4-Column Filing Studio Stats Strip -->
+      <section class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <div class="studio-card-sm rounded-md p-4">
+          <div class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted">TOOLS AVAILABLE</div>
+          <div class="text-2xl font-black mt-1 studio-mono">24+</div>
         </div>
-        <div class="flex flex-wrap gap-2 text-xs">
-          <button class="filter-btn active px-3.5 py-1.5 rounded-lg bg-indigo-600 text-white font-semibold" data-filter="all">All Tools</button>
-          <button class="filter-btn px-3.5 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 font-medium" data-filter="pdf">PDF Tools</button>
-          <button class="filter-btn px-3.5 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 font-medium" data-filter="security">Security & Sign</button>
-          <button class="filter-btn px-3.5 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 font-medium" data-filter="image">Image Tools</button>
-          <button class="filter-btn px-3.5 py-1.5 rounded-lg bg-slate-800 text-slate-300 hover:bg-slate-700 font-medium" data-filter="ai">Convert & AI</button>
+        <div class="studio-card-sm rounded-md p-4">
+          <div class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted">SERVER UPLOADS</div>
+          <div class="text-2xl font-black mt-1 studio-mono text-emerald-700 dark:text-emerald-400">0 MB</div>
         </div>
-      </div>
+        <div class="studio-card-sm rounded-md p-4">
+          <div class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted">FILE SIZE LIMIT</div>
+          <div class="text-2xl font-black mt-1 studio-mono">&#8734;</div>
+        </div>
+        <div class="studio-card-sm rounded-md p-4">
+          <div class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted">SUBSCRIPTION COST</div>
+          <div class="text-2xl font-black mt-1 studio-mono" style="color: var(--accent);">FREE</div>
+        </div>
+      </section>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
-        
-        <!-- Tool 1: JPG to PDF -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="pdf" onclick="openToolModal('jpgToPdf')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center text-pink-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="file-image" class="w-5 h-5"></i>
-            </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Convert</span>
+      <!-- Tools Workspace Header + Search -->
+      <section id="tools" class="space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2 border-b studio-border">
+          <div class="flex items-center gap-3">
+            <h2 class="text-lg sm:text-xl font-black tracking-tight">All Document Utilities</h2>
+            <span class="px-2 py-0.5 text-[11px] studio-mono border studio-border" style="background-color: var(--paper);">24 tools</span>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">JPG / PNG to PDF</h3>
-          <p class="text-xs text-slate-400 mt-1">Combine multiple photos into a clean formatted PDF.</p>
-        </div>
-
-        <!-- Tool 2: PDF to JPG -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfToJpg')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-violet-500/10 border border-violet-500/20 flex items-center justify-center text-violet-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="image" class="w-5 h-5"></i>
-            </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Extract</span>
+          <div class="relative w-full sm:w-72">
+            <i data-lucide="search" class="w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2 studio-text-muted"></i>
+            <input id="toolSearchInput" type="text" placeholder="Filter by tool name..." oninput="filterToolsBySearch(this.value)" class="w-full pl-8 pr-3 py-1.5 text-xs studio-mono border studio-border rounded-md outline-none" style="background-color: var(--paper);">
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">PDF to JPG / PNG</h3>
-          <p class="text-xs text-slate-400 mt-1">Extract high-res pages as separate image files or ZIP.</p>
         </div>
 
-        <!-- Tool 3: PDF Merger -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfMerger')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="merge" class="w-5 h-5"></i>
+        <!-- First 12 Tools Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+
+          <!-- Tool 1: JPG to PDF -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="pdf" onclick="openToolModal('jpgToPdf')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="file-image" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Convert</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Popular</span>
+            <h3 class="text-sm font-bold">JPG / PNG to PDF</h3>
+            <p class="text-xs studio-text-muted mt-1">Combine multiple photos into a clean formatted PDF.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">PDF Merger</h3>
-          <p class="text-xs text-slate-400 mt-1">Combine two or more PDF files into a single unified file.</p>
-        </div>
 
-        <!-- Tool 4: PDF Splitter -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfSplit')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="scissors" class="w-5 h-5"></i>
+          <!-- Tool 2: PDF to JPG -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfToJpg')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="image" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Extract</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Split</span>
+            <h3 class="text-sm font-bold">PDF to JPG / PNG</h3>
+            <p class="text-xs studio-text-muted mt-1">Export PDF pages as high-resolution images or ZIP.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">PDF Splitter</h3>
-          <p class="text-xs text-slate-400 mt-1">Extract specific page ranges into new standalone PDFs.</p>
-        </div>
 
-        <!-- Tool 5: Rotate PDF -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfRotate')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="rotate-cw" class="w-5 h-5"></i>
+          <!-- Tool 3: PDF Merger -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfMerge')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="layers" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Merge</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Orient</span>
+            <h3 class="text-sm font-bold">Merge PDFs</h3>
+            <p class="text-xs studio-text-muted mt-1">Combine 2 or more PDF files into one unified document.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">Rotate PDF Pages</h3>
-          <p class="text-xs text-slate-400 mt-1">Rotate all or specific pages 90°, 180°, or 270° permanently.</p>
-        </div>
 
-        <!-- Tool 6: Sign PDF (E-Signature) -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-emerald-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="security" onclick="openToolModal('pdfSign')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="pen-tool" class="w-5 h-5"></i>
+          <!-- Tool 4: PDF Splitter -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfSplit')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="scissors" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Split</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-emerald-950/80 text-emerald-400 border border-emerald-500/30 rounded">Sign</span>
+            <h3 class="text-sm font-bold">Split &amp; Extract PDF</h3>
+            <p class="text-xs studio-text-muted mt-1">Extract specific pages (e.g. 1-3, 5) into new PDFs.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-emerald-400 transition-colors">Sign PDF Document</h3>
-          <p class="text-xs text-slate-400 mt-1">Draw or type your signature and stamp it onto any page.</p>
-        </div>
 
-        <!-- Tool 7: Add Watermark -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="security" onclick="openToolModal('pdfWatermark')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="stamp" class="w-5 h-5"></i>
+          <!-- Tool 5: Rotate PDF Pages -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfRotate')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="rotate-cw" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Orientation</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Protect</span>
+            <h3 class="text-sm font-bold">Rotate PDF Pages</h3>
+            <p class="text-xs studio-text-muted mt-1">Permanently rotate pages 90&deg;, 180&deg;, or 270&deg;.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">Add Watermark</h3>
-          <p class="text-xs text-slate-400 mt-1">Add custom text stamps, angle, opacity, and branding.</p>
-        </div>
 
-        <!-- Tool 8: Page Numbers -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfPageNumbers')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="hash" class="w-5 h-5"></i>
+          <!-- Tool 6: Sign PDF -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="security" onclick="openToolModal('pdfSign')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="pen-tool" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--accent); color: #fff;">Popular</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Organize</span>
+            <h3 class="text-sm font-bold">Sign PDF</h3>
+            <p class="text-xs studio-text-muted mt-1">Draw or type your signature and stamp it onto any PDF.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">Add Page Numbers</h3>
-          <p class="text-xs text-slate-400 mt-1">Insert header or footer numbering across all pages.</p>
-        </div>
 
-        <!-- Tool 9: Redact & Blackout -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-red-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="security" onclick="openToolModal('pdfRedact')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-red-500/10 border border-red-500/20 flex items-center justify-center text-red-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="eye-off" class="w-5 h-5"></i>
+          <!-- Tool 7: Watermark PDF -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="security" onclick="openToolModal('pdfWatermark')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="stamp" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Protect</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-red-950/80 text-red-400 border border-red-500/30 rounded">Privacy</span>
+            <h3 class="text-sm font-bold">Watermark PDF</h3>
+            <p class="text-xs studio-text-muted mt-1">Add diagonal text watermarks with custom opacity &amp; color.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-red-400 transition-colors">Redact & Blackout</h3>
-          <p class="text-xs text-slate-400 mt-1">Censor and blackout sensitive text, IDs, and financial records.</p>
-        </div>
 
-        <!-- Tool 10: AI Document Scanner -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-emerald-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="ai" onclick="openToolModal('scanner')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="scan" class="w-5 h-5"></i>
+          <!-- Tool 8: Page Numbers -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfPageNumbers')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="hash" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Format</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-emerald-950/80 text-emerald-400 border border-emerald-500/30 rounded">✨ Auto Scan</span>
+            <h3 class="text-sm font-bold">Add Page Numbers</h3>
+            <p class="text-xs studio-text-muted mt-1">Insert footer page numbers onto every document page.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">AI Document Scanner</h3>
-          <p class="text-xs text-slate-400 mt-1">Real-time edge boundary detection, auto-focus & deskew.</p>
-        </div>
 
-        <!-- Tool 11: AI Digitizer & Typesetter -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-indigo-500/30 hover:border-indigo-400 hover:bg-slate-900/90 transition-all duration-300 cursor-pointer shadow-lg shadow-indigo-950/40" data-category="ai" onclick="openToolModal('aiDigitizer')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-purple-500 flex items-center justify-center text-white group-hover:scale-110 transition-transform shadow-md shadow-indigo-500/30">
-              <i data-lucide="sparkles" class="w-5 h-5"></i>
+          <!-- Tool 9: Redact PDF -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="security" onclick="openToolModal('pdfRedact')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="eye-off" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Privacy</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-indigo-500/20 text-indigo-300 border border-indigo-500/40 rounded">✨ Vector PDF</span>
+            <h3 class="text-sm font-bold">Redact &amp; Blackout</h3>
+            <p class="text-xs studio-text-muted mt-1">Censor and blackout sensitive text, IDs, and records.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-300 transition-colors">AI Document Digitizer</h3>
-          <p class="text-xs text-slate-400 mt-1">Reconstruct paper documents into pristine vector PDFs with colors & tables.</p>
-        </div>
 
-        <!-- Tool 12: DOCX to Text -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="ai" onclick="openToolModal('docxToTxt')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="file-text" class="w-5 h-5"></i>
+          <!-- Tool 10: AI Document Scanner -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="ai" onclick="openToolModal('scanner')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="scan" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--accent); color: #fff;">Auto Scan</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Word</span>
+            <h3 class="text-sm font-bold">AI Document Scanner</h3>
+            <p class="text-xs studio-text-muted mt-1">Real-time edge boundary detection, auto-focus &amp; deskew.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">Word (.docx) to TXT</h3>
-          <p class="text-xs text-slate-400 mt-1">Extract text, paragraphs, and tables securely with XSS sanitizer.</p>
-        </div>
-      </div>
 
-      <!-- Adsterra In-Feed Native Banner (High-Visibility Mid-Grid Ad Space) -->
-      <div class="my-8 bg-slate-900/40 border border-slate-800/80 rounded-2xl p-4">
-        <div class="text-[10px] uppercase tracking-widest text-slate-500 font-semibold text-center mb-2">Sponsored &bull; Supports Free Offline Tools</div>
-        <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/c0c6035e70bf6bd574c7ab1959f6f38a"></script>
-        <div id="container-c0c6035e70bf6bd574c7ab1959f6f38a"></div>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
-        <!-- Tool 13: Markdown / Text to PDF -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="ai" onclick="openToolModal('textToPdf')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="type" class="w-5 h-5"></i>
+          <!-- Tool 11: AI Digitizer & Typesetter -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="ai" onclick="openToolModal('aiDigitizer')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--accent); color: #fff;">
+                <i data-lucide="sparkles" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila);">Vector PDF</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Create</span>
+            <h3 class="text-sm font-bold">AI Document Digitizer</h3>
+            <p class="text-xs studio-text-muted mt-1">Reconstruct paper documents into pristine vector PDFs.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">Text / Notes to PDF</h3>
-          <p class="text-xs text-slate-400 mt-1">Type or paste raw notes/markdown and compile as a vector PDF.</p>
-        </div>
 
-        <!-- Tool 14: Image Compressor & Resizer -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-amber-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="image" onclick="openToolModal('imageCompress')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="shrink" class="w-5 h-5"></i>
+          <!-- Tool 12: DOCX to Text -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="ai" onclick="openToolModal('docxToTxt')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Word</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Compress</span>
+            <h3 class="text-sm font-bold">Word (.docx) to TXT</h3>
+            <p class="text-xs studio-text-muted mt-1">Extract text, paragraphs, and tables securely offline.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">Image Compressor</h3>
-          <p class="text-xs text-slate-400 mt-1">Reduce image file size up to 90% and adjust custom width/height.</p>
         </div>
 
-        <!-- Tool 15: Image Format Converter -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="image" onclick="openToolModal('imgConvert')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="refresh-cw" class="w-5 h-5"></i>
+        <!-- Adsterra In-Feed Native Banner (High-Visibility Mid-Grid Ad Space) -->
+        <div class="studio-card rounded-md p-4">
+          <div class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted text-center mb-2">01 / SPONSORED &bull; SUPPORTS FREE OFFLINE TOOLS</div>
+          <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/c0c6035e70bf6bd574c7ab1959f6f38a"></script>
+          <div id="container-c0c6035e70bf6bd574c7ab1959f6f38a"></div>
+        </div>
+
+        <!-- Remaining 12 Tools Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+
+          <!-- Tool 13: Markdown / Text to PDF -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="ai" onclick="openToolModal('textToPdf')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="file-code" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Compile</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Format</span>
+            <h3 class="text-sm font-bold">Text / Notes to PDF</h3>
+            <p class="text-xs studio-text-muted mt-1">Type or paste rich notes and export directly to PDF.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">Image Converter</h3>
-          <p class="text-xs text-slate-400 mt-1">Convert between PNG, JPG, WEBP, and BMP formats instantly.</p>
-        </div>
 
-        <!-- Tool 16: Grayscale / B&W Filter -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-slate-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="image" onclick="openToolModal('imgGrayscale')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-slate-700/30 border border-slate-600 flex items-center justify-center text-slate-300 group-hover:scale-110 transition-transform">
-              <i data-lucide="contrast" class="w-5 h-5"></i>
+          <!-- Tool 14: Image Compressor -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="image" onclick="openToolModal('imgCompress')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="minimize-2" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Optimize</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">B&W</span>
+            <h3 class="text-sm font-bold">Image Compressor</h3>
+            <p class="text-xs studio-text-muted mt-1">Shrink file sizes up to 90% with custom quality slider.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">Black & White Filter</h3>
-          <p class="text-xs text-slate-400 mt-1">Turn color photos or scans into clean high-contrast black & white.</p>
-        </div>
 
-        <!-- Tool 17: AI Document Summarizer & Q&A -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-purple-500/30 hover:border-purple-400 hover:bg-slate-900/90 transition-all duration-300 cursor-pointer shadow-lg shadow-purple-950/30" data-category="ai" onclick="openToolModal('docSummarizer')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-purple-600 to-indigo-600 flex items-center justify-center text-white group-hover:scale-110 transition-transform shadow-md shadow-purple-500/30">
-              <i data-lucide="brain-circuit" class="w-5 h-5"></i>
+          <!-- Tool 15: Image Format Converter -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="image" onclick="openToolModal('imgConvert')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Format</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-purple-500/20 text-purple-300 border border-purple-500/40 rounded">✨ AI Summary</span>
+            <h3 class="text-sm font-bold">Image Converter</h3>
+            <p class="text-xs studio-text-muted mt-1">Convert smoothly between PNG, JPG, WEBP, and BMP.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-purple-300 transition-colors">AI Document Summarizer</h3>
-          <p class="text-xs text-slate-400 mt-1">Extract key takeaways, reading time & word count from PDF/DOCX.</p>
-        </div>
 
-        <!-- Tool 18: QR Code Studio & Scanner -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-emerald-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="security" onclick="openToolModal('qrStudio')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="qr-code" class="w-5 h-5"></i>
+          <!-- Tool 16: Black & White Filter -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="image" onclick="openToolModal('imgGrayscale')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="contrast" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Filter</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Generator & Scan</span>
+            <h3 class="text-sm font-bold">Black &amp; White Filter</h3>
+            <p class="text-xs studio-text-muted mt-1">High-contrast scan look for crisp document readability.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-emerald-400 transition-colors">QR Code Studio</h3>
-          <p class="text-xs text-slate-400 mt-1">Generate custom styled QR codes or scan & decode with camera.</p>
-        </div>
 
-        <!-- Tool 19: Visual PDF Page Organizer -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfOrganizer')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="layout-grid" class="w-5 h-5"></i>
+          <!-- Tool 17: PDF / Image Text OCR -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="ai" onclick="openToolModal('ocrTool')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="scan-text" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--accent); color: #fff;">AI OCR</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Reorder</span>
+            <h3 class="text-sm font-bold">Image to Text (OCR)</h3>
+            <p class="text-xs studio-text-muted mt-1">Extract editable text from photos &amp; screenshots offline.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">Organize PDF Pages</h3>
-          <p class="text-xs text-slate-400 mt-1">Visual grid thumbnail manager to reorder, delete & rotate pages.</p>
-        </div>
 
-        <!-- Tool 20: PDF Invert & Dark Mode -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-amber-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfDarkMode')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="moon-star" class="w-5 h-5"></i>
+          <!-- Tool 18: AI Document Summarizer -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="ai" onclick="openToolModal('aiSummarizer')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="brain-circuit" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Smart AI</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Night Mode</span>
+            <h3 class="text-sm font-bold">AI Document Summarizer</h3>
+            <p class="text-xs studio-text-muted mt-1">Condense essays, PDFs &amp; articles into key bullet points.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-indigo-400 transition-colors">PDF Dark Mode Inverter</h3>
-          <p class="text-xs text-slate-400 mt-1">Convert white glare PDFs to comfortable dark theme or high contrast.</p>
-        </div>
 
-        <!-- Tool 21: Invoice & Receipt Generator -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-teal-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="pdf" onclick="openToolModal('invoiceGen')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-teal-500/10 border border-teal-500/20 flex items-center justify-center text-teal-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="receipt" class="w-5 h-5"></i>
+          <!-- Tool 19: QR Code Studio -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="ai" onclick="openToolModal('qrStudio')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="qr-code" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Utility</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Billing</span>
+            <h3 class="text-sm font-bold">QR Code Studio</h3>
+            <p class="text-xs studio-text-muted mt-1">Generate styled QR codes or scan codes via webcam.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-teal-400 transition-colors">Invoice Generator</h3>
-          <p class="text-xs text-slate-400 mt-1">Create professional vector PDF invoices and receipts with tax math.</p>
-        </div>
 
-        <!-- Tool 22: Certificate & Award Generator -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-yellow-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="pdf" onclick="openToolModal('certificateGen')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center text-yellow-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="award" class="w-5 h-5"></i>
+          <!-- Tool 20: Organize PDF Pages -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfOrganizer')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="layout-grid" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Visual</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Award</span>
+            <h3 class="text-sm font-bold">Organize PDF Pages</h3>
+            <p class="text-xs studio-text-muted mt-1">Visual grid to reorder, delete, and rotate PDF pages.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-yellow-400 transition-colors">Certificate Generator</h3>
-          <p class="text-xs text-slate-400 mt-1">Generate printable high-resolution completion & appreciation certificates.</p>
-        </div>
 
-        <!-- Tool 23: Image Color Palette Extractor -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-pink-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="image" onclick="openToolModal('colorPalette')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-pink-500/10 border border-pink-500/20 flex items-center justify-center text-pink-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="palette" class="w-5 h-5"></i>
+          <!-- Tool 21: PDF Dark Mode Inverter -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="pdf" onclick="openToolModal('pdfDarkMode')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="moon-star" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Eye Care</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Designer</span>
+            <h3 class="text-sm font-bold">PDF Dark Mode</h3>
+            <p class="text-xs studio-text-muted mt-1">Convert white PDFs to comfortable dark mode for night reading.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-pink-400 transition-colors">Color Palette Extractor</h3>
-          <p class="text-xs text-slate-400 mt-1">Extract dominant hex color codes & swatches from any document photo.</p>
-        </div>
 
-        <!-- Tool 24: CSV / Excel Viewer & PDF Exporter -->
-        <div class="tool-card group p-5 rounded-2xl bg-slate-900/50 border border-slate-800 hover:border-cyan-500/50 hover:bg-slate-900/80 transition-all duration-300 cursor-pointer" data-category="ai" onclick="openToolModal('csvToPdf')">
-          <div class="flex items-center justify-between mb-3">
-            <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 group-hover:scale-110 transition-transform">
-              <i data-lucide="table" class="w-5 h-5"></i>
+          <!-- Tool 22: Certificate Generator -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="ai" onclick="openToolModal('certificateGen')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="award" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--accent); color: #fff;">8 Templates</span>
             </div>
-            <span class="text-[11px] font-semibold px-2 py-0.5 bg-slate-800 text-slate-400 rounded">Data</span>
+            <h3 class="text-sm font-bold">Certificate Generator</h3>
+            <p class="text-xs studio-text-muted mt-1">Live preview, 8 templates &amp; digital signature upload.</p>
           </div>
-          <h3 class="text-base font-bold text-white group-hover:text-cyan-400 transition-colors">CSV to Table & PDF</h3>
-          <p class="text-xs text-slate-400 mt-1">Upload CSV data files, preview grid tables, and export as styled PDF.</p>
+
+          <!-- Tool 23: Invoice & Receipt Generator -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="ai" onclick="openToolModal('invoiceGen')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="receipt" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Business</span>
+            </div>
+            <h3 class="text-sm font-bold">Invoice Generator</h3>
+            <p class="text-xs studio-text-muted mt-1">Build clean vector PDF invoices with tax calculation.</p>
+          </div>
+
+          <!-- Tool 24: Color Palette Extractor -->
+          <div class="tool-card rounded-md p-4 cursor-pointer" data-category="image" onclick="openToolModal('paletteExtractor')">
+            <div class="flex items-center justify-between mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center" style="background-color: var(--manila);">
+                <i data-lucide="palette" class="w-4 h-4"></i>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border" style="background-color: var(--manila-soft);">Design</span>
+            </div>
+            <h3 class="text-sm font-bold">Color Palette Extractor</h3>
+            <p class="text-xs studio-text-muted mt-1">Extract dominant hex color codes &amp; swatches from images.</p>
+          </div>
+
+          <!-- Tool 25: CSV to Table & PDF -->
+          <div class="tool-card rounded-md p-4 cursor-pointer sm:col-span-2 xl:col-span-4" data-category="ai" onclick="openToolModal('csvToPdf')">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center flex-shrink-0" style="background-color: var(--manila);">
+                  <i data-lucide="table" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold">CSV to Table &amp; PDF</h3>
+                  <p class="text-xs studio-text-muted">Upload CSV data files, preview grid tables, and export as styled vector PDF.</p>
+                </div>
+              </div>
+              <span class="text-[10px] font-bold uppercase studio-mono px-2 py-0.5 border studio-border flex-shrink-0" style="background-color: var(--manila-soft);">Data</span>
+            </div>
+          </div>
+
         </div>
+      </section>
 
-      </div>
-    </section>
-
-    <!-- High-Visibility 300x250 Ad Spotlight & Free Access Banner -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-      <div class="bg-slate-900/50 border border-slate-800 rounded-3xl p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
-        <div class="lg:col-span-2 space-y-3">
-          <span class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded-full">
-            <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Zero Subscriptions &bull; Zero Watermarks
-          </span>
-          <h3 class="text-2xl font-bold text-white">24+ Pro Document Tools, Always Free</h3>
-          <p class="text-sm text-slate-400 leading-relaxed max-w-2xl">
+      <!-- High-Visibility 300x250 Ad Spotlight -->
+      <section class="studio-manila rounded-md p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
+        <div class="lg:col-span-2 space-y-2.5">
+          <div class="text-[10px] font-bold uppercase tracking-widest studio-mono" style="color: var(--accent);">ZERO SUBSCRIPTIONS &bull; ZERO WATERMARKS</div>
+          <h3 class="text-xl sm:text-2xl font-black">24+ Pro Document Tools, Always Free</h3>
+          <p class="text-xs sm:text-sm studio-text-muted leading-relaxed">
             PDFToolkit runs 100% in your browser so your confidential files never touch a server. Privacy-friendly ads and community support keep every tool unlocked with unlimited file sizes.
           </p>
-          <div class="pt-1 flex flex-wrap gap-3">
-            <a href="#tools" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition">Browse All Tools</a>
-            <a href="#support" class="px-4 py-2 rounded-xl bg-amber-500/15 border border-amber-500/30 hover:bg-amber-500/25 text-amber-300 text-xs font-bold transition">&#9749; Support via UPI</a>
+          <div class="pt-1 flex flex-wrap gap-2.5">
+            <a href="#tools" class="studio-btn-primary px-4 py-2 rounded-md text-xs font-bold">Browse All Tools</a>
+            <a href="#support" class="studio-btn px-4 py-2 rounded-md text-xs font-bold" style="background-color: var(--paper);">&#9749; Support via UPI</a>
           </div>
         </div>
-        <div class="flex flex-col items-center justify-center bg-slate-950/70 border border-slate-800/80 rounded-2xl p-3">
-          <span class="text-[10px] uppercase tracking-widest text-slate-500 font-semibold mb-2">Advertisement</span>
-          <div class="min-w-[300px] min-h-[250px] flex items-center justify-center rounded-xl overflow-hidden">
+        <div class="studio-card-sm rounded-md p-3 flex flex-col items-center justify-center">
+          <span class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted mb-2">02 / ADVERTISEMENT</span>
+          <div class="min-w-[300px] min-h-[250px] flex items-center justify-center overflow-hidden">
             <script>
               atOptions = {
                 'key' : 'a4a148cfb61fefe53fd2250737a6a448',
@@ -549,266 +655,259 @@
             <script data-cfasync="false" src="https://bauval.org/22/a4a148cfb61fefe53fd2250737a6a448"></script>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Security & Privacy Architecture Section -->
-    <section id="security" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-slate-800">
-      <div class="text-center max-w-3xl mx-auto mb-12">
-        <h2 class="text-3xl font-bold text-white">Enterprise-Grade Client-Side Security</h2>
-        <p class="mt-3 text-slate-400">Why OmniConvert is more secure than traditional online converters</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
-          <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-4">
-            <i data-lucide="lock" class="w-5 h-5"></i>
-          </div>
-          <h3 class="text-lg font-semibold text-white">Zero Server Data Leaks</h3>
-          <p class="text-sm text-slate-400 mt-2">
-            Standard converters upload your sensitive contracts to remote clouds. OmniConvert executes all conversions directly inside your browser's V8 JavaScript engine.
-          </p>
+      <!-- Security & Privacy Architecture Section -->
+      <section id="security" class="space-y-4">
+        <div class="flex items-center justify-between pb-2 border-b studio-border">
+          <h2 class="text-lg sm:text-xl font-black">Enterprise-Grade Client-Side Security</h2>
+          <span class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted">03 / SECURITY</span>
         </div>
-
-        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
-          <div class="w-10 h-10 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center mb-4">
-            <i data-lucide="shield-alert" class="w-5 h-5"></i>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="studio-card-sm rounded-md p-5">
+            <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center mb-3" style="background-color: var(--manila);">
+              <i data-lucide="lock" class="w-4 h-4"></i>
+            </div>
+            <h3 class="text-sm font-bold">Zero Server Data Leaks</h3>
+            <p class="text-xs studio-text-muted mt-1.5 leading-relaxed">
+              PDFToolkit executes all conversions directly inside your browser's JavaScript engine. Your sensitive contracts never leave your device.
+            </p>
           </div>
-          <h3 class="text-lg font-semibold text-white">XSS & Zip-Slip Hardened</h3>
-          <p class="text-sm text-slate-400 mt-2">
-            Incoming `.docx` and `.pdf` streams are sanitized using DOMPurify and strict bounds checking, neutralizing malicious XXE payloads and infinite expansion loops.
-          </p>
-        </div>
-
-        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
-          <div class="w-10 h-10 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center mb-4">
-            <i data-lucide="trash-2" class="w-5 h-5"></i>
+          <div class="studio-card-sm rounded-md p-5">
+            <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center mb-3" style="background-color: var(--manila);">
+              <i data-lucide="shield-alert" class="w-4 h-4"></i>
+            </div>
+            <h3 class="text-sm font-bold">XSS &amp; Zip-Slip Hardened</h3>
+            <p class="text-xs studio-text-muted mt-1.5 leading-relaxed">
+              Incoming .docx and .pdf streams are sanitized using DOMPurify and strict bounds checking, neutralizing malicious payloads.
+            </p>
           </div>
-          <h3 class="text-lg font-semibold text-white">Automatic Memory Purging</h3>
-          <p class="text-sm text-slate-400 mt-2">
-            Allocated binary chunks and Blob URLs are automatically revoked via `URL.revokeObjectURL()` immediately after download, preventing memory leaks and forensic RAM scrapes.
-          </p>
+          <div class="studio-card-sm rounded-md p-5">
+            <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center mb-3" style="background-color: var(--manila);">
+              <i data-lucide="trash-2" class="w-4 h-4"></i>
+            </div>
+            <h3 class="text-sm font-bold">Automatic Memory Purging</h3>
+            <p class="text-xs studio-text-muted mt-1.5 leading-relaxed">
+              Allocated binary chunks and Blob URLs are revoked via <code class="studio-mono">URL.revokeObjectURL()</code> immediately after download.
+            </p>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- SEO FAQ Section -->
-    <section id="faq" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-slate-800">
-      <h2 class="text-2xl font-bold text-white text-center mb-8">Frequently Asked Questions</h2>
-      <div class="space-y-4">
-        <details class="group bg-slate-900/60 p-4 rounded-xl border border-slate-800">
-          <summary class="font-medium text-white cursor-pointer list-none flex justify-between items-center">
-            <span>Are my confidential documents uploaded to any server?</span>
-            <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-open:rotate-180"></i>
-          </summary>
-          <p class="text-sm text-slate-400 mt-3">
-            No. PDFToolkit uses WebAssembly, HTML5 Canvas, and modern Web APIs. The processing happens 100% locally on your computer/phone. Even if you turn off your Wi-Fi after loading the page, it works completely offline!
-          </p>
-        </details>
+      <!-- FAQ Section -->
+      <section id="faq" class="space-y-4">
+        <div class="flex items-center justify-between pb-2 border-b studio-border">
+          <h2 class="text-lg sm:text-xl font-black">Frequently Asked Questions</h2>
+          <span class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted">04 / FAQ</span>
+        </div>
+        <div class="space-y-2.5">
+          <details class="group studio-card-sm rounded-md p-4">
+            <summary class="text-sm font-bold cursor-pointer list-none flex justify-between items-center">
+              <span>Are my confidential documents uploaded to any server?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-open:rotate-180"></i>
+            </summary>
+            <p class="text-xs studio-text-muted mt-2.5 leading-relaxed">
+              No. PDFToolkit uses WebAssembly, HTML5 Canvas, and modern Web APIs. All processing happens 100% locally on your device—even offline!
+            </p>
+          </details>
+          <details class="group studio-card-sm rounded-md p-4">
+            <summary class="text-sm font-bold cursor-pointer list-none flex justify-between items-center">
+              <span>Is PDFToolkit completely free?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-open:rotate-180"></i>
+            </summary>
+            <p class="text-xs studio-text-muted mt-2.5 leading-relaxed">
+              Yes, PDFToolkit is 100% free with no file size limits, no watermarks, and no sign-up required.
+            </p>
+          </details>
+          <details class="group studio-card-sm rounded-md p-4">
+            <summary class="text-sm font-bold cursor-pointer list-none flex justify-between items-center">
+              <span>How does the certificate signature upload work?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-open:rotate-180"></i>
+            </summary>
+            <p class="text-xs studio-text-muted mt-2.5 leading-relaxed">
+              Upload a photo of your handwritten signature (JPG/PNG). PDFToolkit automatically removes the paper background and converts it into a clean transparent stamp embedded in the PDF.
+            </p>
+          </details>
+          <details class="group studio-card-sm rounded-md p-4">
+            <summary class="text-sm font-bold cursor-pointer list-none flex justify-between items-center">
+              <span>Can I use PDFToolkit without internet after the first load?</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-open:rotate-180"></i>
+            </summary>
+            <p class="text-xs studio-text-muted mt-2.5 leading-relaxed">
+              Yes! PDFToolkit is a Progressive Web App (PWA). Once loaded, a Service Worker caches core assets so you can install it and work offline.
+            </p>
+          </details>
+        </div>
+      </section>
 
-        <details class="group bg-slate-900/60 p-4 rounded-xl border border-slate-800">
-          <summary class="font-medium text-white cursor-pointer list-none flex justify-between items-center">
-            <span>Is PDFToolkit completely free?</span>
-            <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-open:rotate-180"></i>
-          </summary>
-          <p class="text-sm text-slate-400 mt-3">
-            Yes, PDFToolkit is 100% free with no file size limits, no watermarks, and no sign-up required. Ever.
-          </p>
-        </details>
-
-        <details class="group bg-slate-900/60 p-4 rounded-xl border border-slate-800">
-          <summary class="font-medium text-white cursor-pointer list-none flex justify-between items-center">
-            <span>How does the certificate signature upload work?</span>
-            <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-open:rotate-180"></i>
-          </summary>
-          <p class="text-sm text-slate-400 mt-3">
-            Upload a photo of your handwritten signature (JPG/PNG). PDFToolkit automatically removes the paper background and converts it into a clean transparent digital signature stamp embedded in the certificate PDF.
-          </p>
-        </details>
-
-        <details class="group bg-slate-900/60 p-4 rounded-xl border border-slate-800">
-          <summary class="font-medium text-white cursor-pointer list-none flex justify-between items-center">
-            <span>Can I share converted documents directly to WhatsApp or Gmail?</span>
-            <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-open:rotate-180"></i>
-          </summary>
-          <p class="text-sm text-slate-400 mt-3">
-            Yes! On supported mobile and desktop browsers, PDFToolkit integrates directly with the native Web Share API, allowing you to beam files straight to WhatsApp, Gmail, Slack and other apps instantly.
-          </p>
-        </details>
-
-        <details class="group bg-slate-900/60 p-4 rounded-xl border border-slate-800">
-          <summary class="font-medium text-white cursor-pointer list-none flex justify-between items-center">
-            <span>Can I use PDFToolkit without internet after the first load?</span>
-            <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-open:rotate-180"></i>
-          </summary>
-          <p class="text-sm text-slate-400 mt-3">
-            Yes! PDFToolkit is a Progressive Web App (PWA). Once loaded, a Service Worker caches all assets. Install it as an app on your device and use all tools completely offline afterwards.
-          </p>
-        </details>
-      </div>
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-      <hr style="border:none;border-top:1px solid rgba(99,102,241,.12)" class="mb-14">
-      <div class="text-center mb-10">
-        <span class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 rounded-full mb-4"><i data-lucide="user-round" class="w-3 h-3"></i> The Developer</span>
-        <h2 class="text-3xl font-bold text-white">About PDFToolkit</h2>
-      </div>
-      <div class="max-w-4xl mx-auto">
-        <div style="box-shadow:0 0 0 1px rgba(99,102,241,.12),0 8px 32px rgba(99,102,241,.06)" class="bg-slate-900/60 border border-slate-800 rounded-3xl overflow-hidden">
-          <div class="flex flex-col md:flex-row items-stretch">
-            <div class="md:w-72 w-full flex-shrink-0" style="background:linear-gradient(135deg,rgba(79,70,229,.25),rgba(124,58,237,.15),rgba(15,23,42,.95))">
-              <div class="h-full flex flex-col items-center justify-center gap-5 p-10">
-                <div class="relative">
-                  <div style="box-shadow:0 0 0 4px rgba(99,102,241,.3),0 0 40px rgba(99,102,241,.2)" class="w-36 h-36 rounded-full overflow-hidden border-4 border-indigo-500/50 bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center" id="devAvatarWrap">
-                    <img src="dev_photo.jpg" alt="Manmath Sangave" class="w-full h-full object-cover object-[50%_15%]" id="devPhotoImg">
-                  </div>
-                  <div class="absolute -bottom-1 -right-1 w-8 h-8 bg-indigo-600 border-2 border-slate-900 rounded-full flex items-center justify-center">
-                    <i data-lucide="check" class="w-4 h-4 text-white"></i>
-                  </div>
-                </div>
-                <div class="text-center">
-                  <div class="text-xl font-black text-white">Manmath Sangave</div>
-                  <div class="text-xs text-indigo-300 mt-1 font-medium">Developer &amp; Designer</div>
-                  <div class="mt-3 flex items-center justify-center gap-2">
-                    <span class="px-2 py-0.5 bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 rounded text-[10px] font-semibold">India 🇮🇳</span>
-                    <span class="px-2 py-0.5 bg-purple-500/20 text-purple-300 border border-purple-500/30 rounded text-[10px] font-semibold">Open Source</span>
-                  </div>
-                </div>
+      <!-- About Developer Section -->
+      <section id="about" class="space-y-4">
+        <div class="flex items-center justify-between pb-2 border-b studio-border">
+          <h2 class="text-lg sm:text-xl font-black">About the Developer</h2>
+          <span class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted">05 / CREATOR</span>
+        </div>
+        <div class="studio-card rounded-md overflow-hidden flex flex-col md:flex-row">
+          <div class="md:w-64 w-full flex-shrink-0 p-6 flex flex-col items-center justify-center gap-4 border-b md:border-b-0 md:border-r studio-border" style="background-color: var(--manila);">
+            <div class="relative">
+              <div id="devAvatarWrap" class="w-32 h-32 rounded-full overflow-hidden border-2 studio-border flex items-center justify-center" style="background-color: var(--accent); box-shadow: var(--shadow-ink-sm);">
+                <img src="dev_photo.jpg" alt="Manmath Sangave" class="w-full h-full object-cover object-[50%_15%]" id="devPhotoImg">
+              </div>
+              <div class="absolute -bottom-1 -right-1 w-7 h-7 rounded-full border-2 studio-border flex items-center justify-center" style="background-color: var(--accent); color: #fff;">
+                <i data-lucide="check" class="w-3.5 h-3.5"></i>
               </div>
             </div>
-            <div class="flex-1 p-8 md:p-10">
-              <h3 class="text-2xl font-black text-white">Built with love for <span style="background:linear-gradient(135deg,#818cf8,#a855f7 50%,#ec4899);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">Privacy &amp; Freedom</span></h3>
-              <p class="mt-4 text-slate-400 leading-relaxed">Hi! I'm <strong class="text-white">Manmath Sangave</strong>, the developer behind PDFToolkit. I built this platform because I was frustrated with online PDF tools that force you to upload your private contracts, ID cards, and personal documents to anonymous servers just to do a simple file conversion.</p>
-              <p class="mt-3 text-slate-400 leading-relaxed">PDFToolkit is my answer — a full-featured document suite that runs <strong class="text-white">100% inside your browser</strong>. No account, no uploads, no data collection. Your files stay yours.</p>
-              <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div class="flex items-start gap-2.5"><div class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="check" class="w-3 h-3"></i></div><span class="text-sm text-slate-300">24+ free professional tools</span></div>
-                <div class="flex items-start gap-2.5"><div class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="check" class="w-3 h-3"></i></div><span class="text-sm text-slate-300">100% client-side processing</span></div>
-                <div class="flex items-start gap-2.5"><div class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="check" class="w-3 h-3"></i></div><span class="text-sm text-slate-300">Works completely offline (PWA)</span></div>
-                <div class="flex items-start gap-2.5"><div class="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="check" class="w-3 h-3"></i></div><span class="text-sm text-slate-300">No watermarks, no sign-up</span></div>
-              </div>
-              <div class="mt-8 flex flex-wrap gap-3">
-                <a href="#support" class="inline-flex items-center gap-2 px-5 py-2.5 text-white text-sm font-bold rounded-xl shadow-lg transition active:scale-95" style="background:linear-gradient(135deg,#f97316,#ef4444)">&#9749; Support My Work</a>
-                <a href="#reviews" class="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-800 border border-slate-700 hover:border-indigo-500/50 text-slate-300 hover:text-white text-sm font-semibold rounded-xl transition"><i data-lucide="star" class="w-4 h-4 text-amber-400"></i> Leave a Review</a>
+            <div class="text-center">
+              <div class="text-base font-black">Manmath Sangave</div>
+              <div class="text-xs studio-text-muted font-medium">Developer &amp; Designer</div>
+              <div class="mt-2 flex items-center justify-center gap-1.5">
+                <span class="px-2 py-0.5 text-[10px] studio-mono font-bold border studio-border" style="background-color: var(--paper);">India</span>
+                <span class="px-2 py-0.5 text-[10px] studio-mono font-bold border studio-border" style="background-color: var(--paper);">Open Source</span>
               </div>
             </div>
           </div>
+          <div class="flex-1 p-6 space-y-4">
+            <h3 class="text-lg font-black">Developed by Manmath Sangave</h3>
+            <p class="text-xs sm:text-sm studio-text-muted leading-relaxed">
+              Hi! I&rsquo;m <strong>Manmath Sangave</strong>. I built <strong>PDFToolkit</strong> because everyday PDF and document tools shouldn&rsquo;t force you to upload private files to unknown servers, pay monthly subscriptions, or put up with watermarks.
+            </p>
+            <p class="text-xs sm:text-sm studio-text-muted leading-relaxed">
+              Every tool on PDFToolkit runs directly inside your browser &mdash; fast, offline-ready, and completely private.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1 text-xs font-semibold">
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 flex-shrink-0" style="color: var(--accent);"></i> 100% Client-Side Privacy</div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 flex-shrink-0" style="color: var(--accent);"></i> Works Completely Offline</div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 flex-shrink-0" style="color: var(--accent);"></i> Zero Sign-Up &amp; Zero Watermarks</div>
+              <div class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 flex-shrink-0" style="color: var(--accent);"></i> 24+ Everyday Utilities in One Place</div>
+            </div>
+            <div class="pt-2 flex flex-wrap gap-2.5">
+              <a href="#support" class="studio-btn-primary px-4 py-2 rounded-md text-xs font-bold flex items-center gap-1.5">&#9749; Buy Me a Chai</a>
+              <a href="#reviews" class="studio-btn px-4 py-2 rounded-md text-xs font-bold flex items-center gap-1.5" style="background-color: var(--paper);"><i data-lucide="star" class="w-3.5 h-3.5"></i> Leave a Review</a>
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- BUY ME A CHAI / UPI SUPPORT -->
-    <section id="support" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-      <hr style="border:none;border-top:1px solid rgba(99,102,241,.12)" class="mb-14">
-      <div class="max-w-2xl mx-auto">
-        <div style="box-shadow:0 0 0 1px rgba(245,158,11,.15),0 8px 32px rgba(245,158,11,.06);background:linear-gradient(135deg,rgba(120,53,15,.22),rgba(15,23,42,.97) 60%)" class="rounded-3xl overflow-hidden border border-amber-500/20">
-          <div class="p-8 sm:p-10">
-            <div class="flex items-center gap-3 mb-4">
-              <span class="text-4xl">&#9749;</span>
+      <!-- Support / Buy Me a Chai (UPI) Section -->
+      <section id="support" class="space-y-4">
+        <div class="flex items-center justify-between pb-2 border-b studio-border">
+          <h2 class="text-lg sm:text-xl font-black">Buy Me a Chai! &#9749;</h2>
+          <span class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted">06 / SUPPORT</span>
+        </div>
+        <div class="studio-manila rounded-md p-6">
+          <p class="text-xs sm:text-sm studio-text-muted leading-relaxed mb-5">
+            PDFToolkit is built and maintained solo by <strong>Manmath Sangave</strong>, completely free. If this tool saved your time, consider supporting with a small tip!
+          </p>
+          <div class="studio-card-sm rounded-md p-5 flex flex-col sm:flex-row items-center gap-6">
+            <div class="flex flex-col items-center gap-2 flex-shrink-0">
+              <div id="upiQrCode" class="w-36 h-36 bg-white border studio-border rounded-md overflow-hidden flex items-center justify-center p-1"></div>
+              <span class="text-[10px] studio-mono studio-text-muted uppercase">Scan with any UPI App</span>
+            </div>
+            <div class="flex-1 w-full space-y-3">
               <div>
-                <h2 class="text-2xl font-black text-white">Buy Me a Chai!</h2>
-                <p class="text-amber-400 text-sm font-medium">If PDFToolkit saved your time, consider buying me a cup</p>
-              </div>
-            </div>
-            <p class="text-slate-400 text-sm leading-relaxed">PDFToolkit is built and maintained solo by <strong class="text-white">Manmath Sangave</strong>, completely free. If this tool has been useful — whether for office work, studies, or personal projects — your small tip motivates new features!</p>
-            <div class="mt-8 bg-slate-900/80 border border-amber-500/20 rounded-2xl p-6">
-              <div class="flex flex-col sm:flex-row items-center gap-6">
-                <div class="flex flex-col items-center gap-2 flex-shrink-0">
-                  <div id="upiQrCode" class="w-36 h-36 bg-white rounded-xl overflow-hidden flex items-center justify-center p-1"></div>
-                  <span class="text-xs text-slate-500">Scan with any UPI App</span>
-                </div>
-                <div class="flex-1 w-full">
-                  <div class="text-xs text-slate-500 mb-1 uppercase tracking-wider font-semibold">UPI ID</div>
-                  <div class="flex items-center gap-2 bg-slate-800 border border-slate-700 rounded-xl px-4 py-3 mb-4">
-                    <i data-lucide="smartphone" class="w-4 h-4 text-amber-400 flex-shrink-0"></i>
-                    <span class="font-mono font-bold text-white text-sm flex-1">7030403004-3@ybl</span>
-                    <button onclick="copyUpiId()" class="px-3 py-1 bg-amber-500/20 hover:bg-amber-500/40 text-amber-400 text-xs font-bold rounded-lg border border-amber-500/30 transition flex items-center gap-1">
-                      <i data-lucide="copy" class="w-3 h-3"></i> Copy
-                    </button>
-                  </div>
-                  <div class="text-xs text-slate-500 mb-2 uppercase tracking-wider font-semibold">Quick Tip Amount</div>
-                  <div class="flex flex-wrap gap-2 mb-4">
-                    <button onclick="setUpiAmount(10)"  class="px-3.5 py-1.5 bg-slate-800 border border-slate-700 hover:border-amber-400/60 hover:bg-amber-500/10 text-slate-300 hover:text-amber-300 rounded-lg text-sm font-semibold transition">Rs.10</button>
-                    <button onclick="setUpiAmount(21)"  class="px-3.5 py-1.5 bg-slate-800 border border-slate-700 hover:border-amber-400/60 hover:bg-amber-500/10 text-slate-300 hover:text-amber-300 rounded-lg text-sm font-semibold transition">Rs.21</button>
-                    <button onclick="setUpiAmount(51)"  class="px-3.5 py-1.5 bg-slate-800 border border-slate-700 hover:border-amber-400/60 hover:bg-amber-500/10 text-slate-300 hover:text-amber-300 rounded-lg text-sm font-semibold transition">Rs.51</button>
-                    <button onclick="setUpiAmount(101)" class="px-3.5 py-1.5 bg-amber-600/20 border border-amber-500/40 text-amber-300 hover:bg-amber-500/30 rounded-lg text-sm font-bold transition">Rs.101 &#11088;</button>
-                  </div>
-                  <div class="flex flex-wrap gap-2">
-                    <span class="px-3 py-1.5 bg-slate-800 border border-slate-700 rounded-lg text-xs font-bold text-slate-300">GPay</span>
-                    <span class="px-3 py-1.5 bg-slate-800 border border-slate-700 rounded-lg text-xs font-bold text-slate-300">PhonePe</span>
-                    <span class="px-3 py-1.5 bg-slate-800 border border-slate-700 rounded-lg text-xs font-bold text-slate-300">Paytm</span>
-                    <span class="px-3 py-1.5 bg-slate-800 border border-slate-700 rounded-lg text-xs font-bold text-slate-300">BHIM UPI</span>
-                  </div>
+                <div class="text-[10px] studio-mono studio-text-muted uppercase font-bold mb-1">UPI ID</div>
+                <div class="flex items-center gap-2 border studio-border rounded-md px-3 py-2.5" style="background-color: var(--desk-bg);">
+                  <i data-lucide="smartphone" class="w-4 h-4 flex-shrink-0" style="color: var(--accent);"></i>
+                  <span class="studio-mono font-bold text-sm flex-1 truncate">7030403004-3@ybl</span>
+                  <button onclick="copyUpiId()" class="studio-btn px-3 py-1 rounded-sm text-xs font-bold flex items-center gap-1" style="background-color: var(--manila);">
+                    <i data-lucide="copy" class="w-3 h-3"></i> Copy
+                  </button>
                 </div>
               </div>
-            </div>
-            <div id="upiToast" class="hidden mt-4 p-3 bg-emerald-500/20 border border-emerald-500/30 rounded-xl text-emerald-300 text-sm text-center font-medium">
-              UPI ID copied! Paste it in your payment app. Thank you! &#9829;
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- REVIEWS SECTION -->
-    <section id="reviews" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-      <hr style="border:none;border-top:1px solid rgba(99,102,241,.12)" class="mb-14">
-      <div class="text-center mb-10">
-        <span class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 bg-amber-500/10 text-amber-400 border border-amber-500/20 rounded-full mb-4"><i data-lucide="star" class="w-3 h-3"></i> Community Reviews</span>
-        <h2 class="text-3xl font-bold text-white">What People Say</h2>
-        <p class="text-slate-400 mt-2 text-sm">Real reviews from real users — stored in your browser</p>
-      </div>
-      <div id="reviewWall" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mb-12">
-        <div style="animation:slideUp .4s ease both" class="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 hover:border-indigo-500/30 transition">
-          <div class="flex items-center gap-3 mb-3"><div class="w-10 h-10 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center font-bold text-white text-sm flex-shrink-0">RK</div><div><div class="font-semibold text-white text-sm">Rahul K.</div><div class="text-xs text-slate-500">Mumbai, India</div></div><div class="ml-auto text-amber-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
-          <p class="text-sm text-slate-400">&ldquo;Incredible! I merged 6 PDFs without uploading anything. My contracts stay private. Best tool I&apos;ve found.&rdquo;</p>
-          <div class="mt-3 text-[10px] text-slate-600">Aug 2026</div>
-        </div>
-        <div style="animation:slideUp .4s ease both .1s" class="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 hover:border-indigo-500/30 transition">
-          <div class="flex items-center gap-3 mb-3"><div class="w-10 h-10 rounded-full bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center font-bold text-white text-sm flex-shrink-0">PT</div><div><div class="font-semibold text-white text-sm">Priya T.</div><div class="text-xs text-slate-500">Pune, India</div></div><div class="ml-auto text-amber-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</div></div>
-          <p class="text-sm text-slate-400">&ldquo;The certificate generator with 8 templates is amazing! Live preview is super helpful. My students love their certificates!&rdquo;</p>
-          <div class="mt-3 text-[10px] text-slate-600">Aug 2026</div>
-        </div>
-        <div style="animation:slideUp .4s ease both .2s" class="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 hover:border-indigo-500/30 transition">
-          <div class="flex items-center gap-3 mb-3"><div class="w-10 h-10 rounded-full bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center font-bold text-white text-sm flex-shrink-0">AS</div><div><div class="font-semibold text-white text-sm">Akash S.</div><div class="text-xs text-slate-500">Bengaluru, India</div></div><div class="ml-auto text-amber-400 text-sm">&#9733;&#9733;&#9733;&#9733;&#9734;</div></div>
-          <p class="text-sm text-slate-400">&ldquo;AI document scanner digitizes my notes perfectly. Works offline for field work where internet is spotty.&rdquo;</p>
-          <div class="mt-3 text-[10px] text-slate-600">Aug 2026</div>
-        </div>
-      </div>
-      <!-- Review Submit Form -->
-      <div class="max-w-xl mx-auto bg-slate-900/60 border border-slate-800 rounded-2xl p-6 sm:p-8">
-        <h3 class="text-lg font-bold text-white mb-1 flex items-center gap-2"><i data-lucide="message-square-plus" class="w-5 h-5 text-indigo-400"></i>Leave Your Review</h3>
-        <p class="text-xs text-slate-500 mb-5">Stored locally in your browser &mdash; shown above</p>
-        <div class="space-y-4">
-          <input id="reviewName" type="text" placeholder="Your name" maxlength="40" class="w-full px-4 py-2.5 bg-slate-800 border border-slate-700 focus:border-indigo-500 rounded-xl text-sm text-white placeholder-slate-500 outline-none transition">
-          <div>
-            <label class="text-xs text-slate-400 mb-2 block font-medium">Rating</label>
-            <div id="starRatingRow" class="flex gap-2">
-              <button class="star-btn text-slate-600 text-2xl" data-val="1" onclick="setReviewStar(1)">&#9733;</button>
-              <button class="star-btn text-slate-600 text-2xl" data-val="2" onclick="setReviewStar(2)">&#9733;</button>
-              <button class="star-btn text-slate-600 text-2xl" data-val="3" onclick="setReviewStar(3)">&#9733;</button>
-              <button class="star-btn text-slate-600 text-2xl" data-val="4" onclick="setReviewStar(4)">&#9733;</button>
-              <button class="star-btn text-slate-600 text-2xl" data-val="5" onclick="setReviewStar(5)">&#9733;</button>
+              <div>
+                <div class="text-[10px] studio-mono studio-text-muted uppercase font-bold mb-1.5">Quick Tip Amount</div>
+                <div class="flex flex-wrap gap-2">
+                  <button onclick="setUpiAmount(10)" class="studio-btn px-3 py-1.5 rounded-sm text-xs font-bold studio-mono" style="background-color: var(--paper);">Rs.10</button>
+                  <button onclick="setUpiAmount(21)" class="studio-btn px-3 py-1.5 rounded-sm text-xs font-bold studio-mono" style="background-color: var(--paper);">Rs.21</button>
+                  <button onclick="setUpiAmount(51)" class="studio-btn px-3 py-1.5 rounded-sm text-xs font-bold studio-mono" style="background-color: var(--paper);">Rs.51</button>
+                  <button onclick="setUpiAmount(101)" class="studio-btn-primary px-3 py-1.5 rounded-sm text-xs font-bold studio-mono">Rs.101 &#11088;</button>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-1 text-[10px] studio-mono font-bold">
+                <span class="px-2.5 py-1 border studio-border rounded-sm" style="background-color: var(--paper);">GPay</span>
+                <span class="px-2.5 py-1 border studio-border rounded-sm" style="background-color: var(--paper);">PhonePe</span>
+                <span class="px-2.5 py-1 border studio-border rounded-sm" style="background-color: var(--paper);">Paytm</span>
+                <span class="px-2.5 py-1 border studio-border rounded-sm" style="background-color: var(--paper);">BHIM UPI</span>
+              </div>
             </div>
           </div>
-          <textarea id="reviewText" placeholder="Share your experience with PDFToolkit..." rows="3" maxlength="300" class="w-full px-4 py-2.5 bg-slate-800 border border-slate-700 focus:border-indigo-500 rounded-xl text-sm text-white placeholder-slate-500 outline-none transition resize-none"></textarea>
-          <button onclick="submitReview()" class="w-full py-3 bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-bold rounded-xl shadow-lg transition active:scale-95 flex items-center justify-center gap-2">
-            <i data-lucide="send" class="w-4 h-4"></i> Submit Review
-          </button>
+          <div id="upiToast" class="hidden mt-4 p-3 border studio-border rounded-md text-xs font-bold text-center studio-mono" style="background-color: var(--paper);">
+            UPI ID copied! Paste it in your payment app. Thank you! &#9829;
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-  </main>
+      <!-- Community Reviews Section -->
+      <section id="reviews" class="space-y-5">
+        <div class="flex items-center justify-between pb-2 border-b studio-border">
+          <h2 class="text-lg sm:text-xl font-black">What Users Say</h2>
+          <span class="text-[10px] uppercase tracking-widest studio-mono studio-text-muted">07 / REVIEWS</span>
+        </div>
 
-  <!-- Global Tool Modal -->
-  <div id="toolModal" class="fixed inset-0 z-50 bg-black/85 backdrop-blur-md hidden items-center justify-center p-4">
-    <div class="bg-slate-900 border border-slate-800 rounded-2xl w-full max-w-2xl overflow-hidden shadow-2xl flex flex-col max-h-[90vh]">
-      <!-- Modal Header -->
+        <div id="reviewWall" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="studio-card-sm rounded-md p-4">
+            <div class="flex items-center gap-2.5 mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center font-black text-xs studio-mono" style="background-color: var(--accent); color: #fff;">RK</div>
+              <div><div class="font-bold text-xs">Rahul K.</div><div class="text-[10px] studio-text-muted">Software Engineer</div></div>
+              <div class="ml-auto text-amber-600 text-xs">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p class="text-xs studio-text-muted leading-relaxed">&ldquo;Best private PDF tool! Merged 15 confidential company PDFs in 2 seconds completely offline without uploading anything.&rdquo;</p>
+            <div class="mt-2.5 text-[10px] studio-mono studio-text-muted">Aug 2026</div>
+          </div>
+
+          <div class="studio-card-sm rounded-md p-4">
+            <div class="flex items-center gap-2.5 mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center font-black text-xs studio-mono" style="background-color: var(--manila);">PT</div>
+              <div><div class="font-bold text-xs">Priya T.</div><div class="text-[10px] studio-text-muted">College Coordinator</div></div>
+              <div class="ml-auto text-amber-600 text-xs">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p class="text-xs studio-text-muted leading-relaxed">&ldquo;The Certificate Generator with 8 templates and live preview saved our college fest hours. Uploading my dean signature worked cleanly!&rdquo;</p>
+            <div class="mt-2.5 text-[10px] studio-mono studio-text-muted">Aug 2026</div>
+          </div>
+
+          <div class="studio-card-sm rounded-md p-4">
+            <div class="flex items-center gap-2.5 mb-2.5">
+              <div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center font-black text-xs studio-mono" style="background-color: var(--manila);">AS</div>
+              <div><div class="font-bold text-xs">Akash S.</div><div class="text-[10px] studio-text-muted">Freelancer</div></div>
+              <div class="ml-auto text-amber-600 text-xs">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <p class="text-xs studio-text-muted leading-relaxed">&ldquo;Invoice Generator + Image Compressor + OCR all in one clean studio with zero limits and zero watermarks.&rdquo;</p>
+            <div class="mt-2.5 text-[10px] studio-mono studio-text-muted">Aug 2026</div>
+          </div>
+        </div>
+
+        <!-- Review Submit Form -->
+        <div class="studio-card rounded-md p-5 sm:p-6 max-w-xl">
+          <h3 class="text-sm font-black mb-1 flex items-center gap-2"><i data-lucide="message-square-plus" class="w-4 h-4" style="color: var(--accent);"></i> Leave Your Review</h3>
+          <p class="text-[11px] studio-text-muted mb-4">Stored locally in your browser &mdash; shown above</p>
+          <div class="space-y-3">
+            <input id="reviewName" type="text" placeholder="Your name" maxlength="40" class="w-full px-3 py-2 border studio-border rounded-md text-xs studio-mono outline-none" style="background-color: var(--desk-bg);">
+            <div>
+              <label class="text-[10px] studio-mono uppercase studio-text-muted mb-1 block font-bold">Rating</label>
+              <div id="starRatingRow" class="flex gap-1.5">
+                <button class="star-btn text-xl" data-val="1" onclick="setReviewStar(1)">&#9733;</button>
+                <button class="star-btn text-xl" data-val="2" onclick="setReviewStar(2)">&#9733;</button>
+                <button class="star-btn text-xl" data-val="3" onclick="setReviewStar(3)">&#9733;</button>
+                <button class="star-btn text-xl" data-val="4" onclick="setReviewStar(4)">&#9733;</button>
+                <button class="star-btn text-xl" data-val="5" onclick="setReviewStar(5)">&#9733;</button>
+              </div>
+            </div>
+            <textarea id="reviewText" placeholder="Share your experience with PDFToolkit..." rows="3" maxlength="300" class="w-full px-3 py-2 border studio-border rounded-md text-xs studio-mono outline-none resize-none" style="background-color: var(--desk-bg);"></textarea>
+            <button onclick="submitReview()" class="studio-btn-primary px-5 py-2.5 rounded-md text-xs font-bold flex items-center gap-2">
+              <i data-lucide="send" class="w-3.5 h-3.5"></i> Submit Review
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Global Tool Modal (kept crisp dark studio theme so app.js injected forms remain high-contrast) -->
+  <div id="toolModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 text-slate-100">
+    <div class="bg-slate-900 border-2 border-stone-900 rounded-xl w-full max-w-2xl overflow-hidden shadow-2xl flex flex-col max-h-[90vh]">
       <div class="px-6 py-4 border-b border-slate-800 flex items-center justify-between">
         <div class="flex items-center gap-3">
-          <div id="modalIcon" class="w-8 h-8 rounded-lg bg-indigo-500/20 text-indigo-400 flex items-center justify-center">
+          <div id="modalIcon" class="w-8 h-8 rounded-lg bg-orange-500/20 text-orange-400 flex items-center justify-center">
             <i data-lucide="wrench" class="w-4 h-4"></i>
           </div>
           <div>
@@ -821,15 +920,13 @@
         </button>
       </div>
 
-      <!-- Modal Body (Dynamic Form) -->
       <div id="modalBody" class="p-6 overflow-y-auto space-y-6 flex-grow">
         <!-- Injected via JavaScript -->
       </div>
 
-      <!-- Modal Footer -->
       <div class="px-6 py-4 border-t border-slate-800 bg-slate-950/60 flex items-center justify-between">
         <button onclick="closeToolModal()" class="px-4 py-2 rounded-lg text-sm text-slate-400 hover:text-white transition">Cancel</button>
-        <button id="modalActionBtn" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-bold text-sm flex items-center gap-2 shadow-lg transition active:scale-95">
+        <button id="modalActionBtn" class="px-5 py-2.5 rounded-xl bg-orange-700 hover:bg-orange-600 text-white font-bold text-sm flex items-center gap-2 shadow-lg transition active:scale-95">
           <span>Process File</span>
           <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </button>
@@ -838,70 +935,52 @@
   </div>
 
   <!-- Footer -->
-  <footer class="border-t border-slate-800 bg-slate-950 pt-12 pb-8">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-10">
-        <div class="col-span-2 md:col-span-1">
-          <div class="flex items-center gap-2 mb-3">
-            <div class="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,#4f46e5,#7c3aed)">
-              <svg viewBox="0 0 32 32" fill="none" class="w-6 h-6"><text x="2" y="20" font-family="Arial Black,sans-serif" font-size="10" font-weight="900" fill="white">PDF</text></svg>
-            </div>
-            <span class="font-black text-lg" style="background:linear-gradient(135deg,#818cf8,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">PDFToolkit</span>
-          </div>
-          <p class="text-xs text-slate-500 leading-relaxed mb-3">Your Documents, Your Privacy. Processed Locally, Delivered Instantly.</p>
-          <p class="text-xs text-slate-600">Built with &#9829; by <span class="text-slate-400 font-medium">Manmath Sangave</span></p>
-        </div>
-        <div>
-          <h4 class="text-xs font-bold text-slate-300 uppercase tracking-wider mb-3">PDF Tools</h4>
-          <ul class="space-y-2 text-xs text-slate-500">
-            <li><a href="#tools" class="hover:text-indigo-400 transition">JPG to PDF</a></li>
-            <li><a href="#tools" class="hover:text-indigo-400 transition">PDF Merger</a></li>
-            <li><a href="#tools" class="hover:text-indigo-400 transition">PDF Splitter</a></li>
-            <li><a href="#tools" class="hover:text-indigo-400 transition">Sign PDF</a></li>
-            <li><a href="#tools" class="hover:text-indigo-400 transition">Certificate Generator</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="text-xs font-bold text-slate-300 uppercase tracking-wider mb-3">AI &amp; More</h4>
-          <ul class="space-y-2 text-xs text-slate-500">
-            <li><a href="#tools" class="hover:text-indigo-400 transition">AI Document Scanner</a></li>
-            <li><a href="#tools" class="hover:text-indigo-400 transition">AI Digitizer (OCR)</a></li>
-            <li><a href="#tools" class="hover:text-indigo-400 transition">Image Compressor</a></li>
-            <li><a href="#tools" class="hover:text-indigo-400 transition">QR Code Studio</a></li>
-            <li><a href="#tools" class="hover:text-indigo-400 transition">Invoice Generator</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="text-xs font-bold text-slate-300 uppercase tracking-wider mb-3">Help &amp; Info</h4>
-          <ul class="space-y-2 text-xs text-slate-500">
-            <li><a href="#security" class="hover:text-indigo-400 transition">Privacy Policy</a></li>
-            <li><a href="#faq" class="hover:text-indigo-400 transition">FAQ</a></li>
-            <li><a href="#about" class="hover:text-indigo-400 transition">About Developer</a></li>
-            <li><a href="#reviews" class="hover:text-indigo-400 transition">Leave a Review</a></li>
-            <li><a href="#support" class="hover:text-amber-400 transition">Buy Me a Chai &#9749;</a></li>
-          </ul>
-        </div>
+  <footer class="border-t-2 studio-border py-8 px-4 sm:px-6" style="background-color: var(--paper);">
+    <div class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs studio-text-muted">
+      <div class="flex items-center gap-2.5">
+        <div class="w-6 h-6 rounded-sm flex items-center justify-center font-black text-[10px] studio-mono text-white border studio-border" style="background-color: var(--accent);">PDF</div>
+        <span><strong class="font-bold" style="color: var(--ink);">PDFToolkit</strong> &copy; 2026 &mdash; Built with &#9829; by Manmath Sangave</span>
       </div>
-      <div class="border-t border-slate-800/60 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-600">
-        <div>&copy; 2026 PDFToolkit by Manmath Sangave. All processing performed on your device.</div>
-        <div class="flex items-center gap-4">
-          <span class="flex items-center gap-1"><i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-800"></i> 100% Client-Side</span>
-          <span class="flex items-center gap-1"><i data-lucide="wifi-off" class="w-3.5 h-3.5 text-indigo-800"></i> Works Offline</span>
-          <span class="flex items-center gap-1"><i data-lucide="zap" class="w-3.5 h-3.5 text-amber-800"></i> Always Free</span>
-        </div>
+      <div class="flex flex-wrap items-center gap-4 studio-mono text-[11px]">
+        <a href="#tools" class="hover:underline">Tools</a>
+        <a href="#security" class="hover:underline">Privacy</a>
+        <a href="#faq" class="hover:underline">FAQ</a>
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#reviews" class="hover:underline">Reviews</a>
+        <a href="#support" class="font-bold hover:underline" style="color: var(--accent);">Buy Me a Chai &#9749;</a>
       </div>
     </div>
   </footer>
 
   <style>
-    @keyframes slideUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes slideUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
     .star-btn{cursor:pointer;transition:transform .15s,color .1s}
-    .star-btn.active{color:#fbbf24;transform:scale(1.15)}
+    .star-btn.active{color:#d97706;transform:scale(1.15)}
   </style>
 
   <script>
-    // Developer photo fallback
-    window.addEventListener('DOMContentLoaded', function() {
+    // Search filter inside Filing Studio
+    function filterToolsBySearch(query) {
+      var q = (query || '').trim().toLowerCase();
+      document.querySelectorAll('.tool-card').forEach(function(card) {
+        var text = (card.innerText || '').toLowerCase();
+        card.style.display = (!q || text.indexOf(q) !== -1) ? 'block' : 'none';
+      });
+    }
+
+    // Update Night Desk / Paper Desk button label when toggled
+    document.addEventListener('DOMContentLoaded', function() {
+      var toggle = document.getElementById('themeToggle');
+      var label = document.getElementById('themeToggleLabel');
+      if (toggle && label) {
+        toggle.addEventListener('click', function() {
+          setTimeout(function() {
+            label.textContent = document.documentElement.classList.contains('dark') ? 'Paper Desk' : 'Night Desk';
+          }, 10);
+        });
+      }
+
+      // Developer photo fallback
       var img = document.getElementById('devPhotoImg');
       if (img) {
         img.onerror = function() {
@@ -909,7 +988,7 @@
           var wrap = document.getElementById('devAvatarWrap');
           if (wrap) {
             var span = document.createElement('span');
-            span.className = 'text-5xl font-black text-white select-none';
+            span.className = 'text-4xl font-black text-white select-none studio-mono';
             span.textContent = 'MS';
             wrap.appendChild(span);
           }
@@ -921,7 +1000,7 @@
         try {
           new QRCode(document.getElementById('upiQrCode'), {
             text: 'upi://pay?pa=7030403004-3@ybl&pn=Manmath%20Sangave&am=21&cu=INR&tn=PDFToolkit%20Support',
-            width: 136, height: 136, colorDark: '#1e1b4b', colorLight: '#ffffff',
+            width: 136, height: 136, colorDark: '#1c1917', colorLight: '#ffffff',
             correctLevel: QRCode.CorrectLevel.H
           });
         } catch(e) { console.warn('QR init:', e); }
@@ -931,7 +1010,6 @@
       var savedReviews = JSON.parse(localStorage.getItem('pdftoolkit_reviews') || '[]');
       savedReviews.forEach(function(r) { appendReviewCard(r, false); });
 
-      // Star rating init
       setReviewStar(5);
     });
 
@@ -942,7 +1020,7 @@
       try {
         new QRCode(el, {
           text: 'upi://pay?pa=7030403004-3@ybl&pn=Manmath%20Sangave&am=' + amt + '&cu=INR&tn=PDFToolkit%20Support',
-          width: 136, height: 136, colorDark: '#1e1b4b', colorLight: '#ffffff',
+          width: 136, height: 136, colorDark: '#1c1917', colorLight: '#ffffff',
           correctLevel: QRCode.CorrectLevel.H
         });
       } catch(e) {}
@@ -962,7 +1040,7 @@
       document.querySelectorAll('.star-btn').forEach(function(b) {
         var v = parseInt(b.dataset.val);
         b.classList.toggle('active', v <= n);
-        b.style.color = v <= n ? '#fbbf24' : '#475569';
+        b.style.color = v <= n ? '#d97706' : '#a8a29e';
       });
     }
 
@@ -970,12 +1048,12 @@
       var wall = document.getElementById('reviewWall');
       if (!wall) return;
       var card = document.createElement('div');
-      card.style.animation = 'slideUp .4s ease both';
-      card.className = 'bg-slate-900/60 border border-indigo-500/20 rounded-2xl p-5 hover:border-indigo-500/40 transition';
+      card.style.animation = 'slideUp .35s ease both';
+      card.className = 'studio-card-sm rounded-md p-4';
       var initials = r.name.trim().split(' ').map(function(w){return w[0]||'';}).join('').toUpperCase().slice(0,2);
       var stars = ''; for(var i=1;i<=5;i++) stars += (i<=r.stars ? '&#9733;' : '&#9734;');
       var clean = r.text.replace(/</g,'&lt;').replace(/>/g,'&gt;');
-      card.innerHTML = '<div class="flex items-center gap-3 mb-3"><div class="w-10 h-10 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center font-bold text-white text-sm flex-shrink-0">' + initials + '</div><div><div class="font-semibold text-white text-sm">' + r.name.replace(/</g,'&lt;') + '</div><div class="text-xs text-slate-500">PDFToolkit User</div></div><div class="ml-auto text-amber-400 text-sm">' + stars + '</div></div><p class="text-sm text-slate-400">&ldquo;' + clean + '&rdquo;</p><div class="mt-3 text-[10px] text-slate-600">' + r.date + '</div>';
+      card.innerHTML = '<div class="flex items-center gap-2.5 mb-2.5"><div class="w-9 h-9 rounded-sm border studio-border flex items-center justify-center font-black text-xs studio-mono" style="background-color: var(--accent); color: #fff;">' + initials + '</div><div><div class="font-bold text-xs">' + r.name.replace(/</g,'&lt;') + '</div><div class="text-[10px] studio-text-muted">PDFToolkit User</div></div><div class="ml-auto text-amber-600 text-xs">' + stars + '</div></div><p class="text-xs studio-text-muted leading-relaxed">&ldquo;' + clean + '&rdquo;</p><div class="mt-2.5 text-[10px] studio-mono studio-text-muted">' + r.date + '</div>';
       if (prepend) wall.prepend(card); else wall.appendChild(card);
     }
 
@@ -991,7 +1069,7 @@
       document.getElementById('reviewName').value = '';
       document.getElementById('reviewText').value = '';
       setReviewStar(5);
-      if (typeof confetti !== 'undefined') confetti({particleCount:80,spread:60,origin:{y:0.6},colors:['#6366f1','#a855f7','#fbbf24']});
+      if (typeof confetti !== 'undefined') confetti({particleCount:80,spread:60,origin:{y:0.6},colors:['#b93815','#f3e5c2','#1c1917']});
     }
   </script>
 

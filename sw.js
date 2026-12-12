@@ -3,7 +3,7 @@
  * Persistent Cache-First Strategy for 100% Offline Capability
  */
 
-const CACHE_NAME = "pdftoolkit-v2.1";
+const CACHE_NAME = "pdftoolkit-v2.2";
 
 // Local core assets to cache immediately upon install
 const STATIC_ASSETS = [
